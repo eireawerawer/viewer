@@ -1,0 +1,10 @@
+.page {
+    display:flex;
+    padding: var(--mantine-spacing-md);
+    gap:1rem;
+}
+
+.container {
+    display:flex;
+    gap:1rem;
+}

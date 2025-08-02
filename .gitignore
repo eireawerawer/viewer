@@ -32,6 +32,10 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+/backend/docker_io
+/backend/nnInteractive
+/backend/viewer_uploads
+
 
 # vercel
 .vercel
